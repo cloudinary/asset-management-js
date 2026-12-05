@@ -1,21 +1,20 @@
-speakeasyVersion: 1.609.0
+speakeasyVersion: 1.813.4
 sources:
     Asset Management API:
         sourceNamespace: asset-management-api
-        sourceRevisionDigest: sha256:195c48465895cdf8aab168c04443bda642b7ca7e31cc8dad806e2a90296a817f
-        sourceBlobDigest: sha256:c6163cffcf1fb1c68ebc7a3047ea3cd7e872306bd082aec17b5b40f13dc6e08b
+        sourceRevisionDigest: sha256:b5a933605aed584fc674dcea8a9f7c3cb9a72e5f93e00d355def8b37bd5b20f5
+        sourceBlobDigest: sha256:746e5b56a412b0ae260633b4dbc8dfd2918200ac2ade68c380a146afdc090426
         tags:
             - latest
-            - speakeasy-sdk-regen-1756988921
-            - 0.3.4
+            - 0.7.12
 targets:
     asset-management-js:
         source: Asset Management API
         sourceNamespace: asset-management-api
-        sourceRevisionDigest: sha256:195c48465895cdf8aab168c04443bda642b7ca7e31cc8dad806e2a90296a817f
-        sourceBlobDigest: sha256:c6163cffcf1fb1c68ebc7a3047ea3cd7e872306bd082aec17b5b40f13dc6e08b
+        sourceRevisionDigest: sha256:b5a933605aed584fc674dcea8a9f7c3cb9a72e5f93e00d355def8b37bd5b20f5
+        sourceBlobDigest: sha256:746e5b56a412b0ae260633b4dbc8dfd2918200ac2ade68c380a146afdc090426
         codeSamplesNamespace: asset-management-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:215e97b9e72c53f2fac942c6e46b0f3a3d40cdf1bacab8b69b00df32a6620209
+        codeSamplesRevisionDigest: sha256:54a1f06643a223b0eb80c611cb0c91bc455e563db3ee4f42863d2af621d3d256
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
